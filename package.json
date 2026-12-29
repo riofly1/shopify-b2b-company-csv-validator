@@ -1,0 +1,29 @@
+{
+  "name": "shopify-b2b-company-csv-validator",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & ES module to pre-validate wholesale customer CSVs before Shopify B2B Company & CompanyLocation import (EU VIES GR->EL/XI normalization, AU ABN Mod-89 checksum, 13-country ISO zoneCode rules, and multi-buyer duplicate Company grouping).",
+  "type": "module",
+  "main": "./validator.mjs",
+  "bin": {
+    "shopify-b2b-csv-check": "./validator.mjs"
+  },
+  "scripts": {
+    "test": "node ./test.mjs",
+    "demo": "node ./validator.mjs ./sample-wholesale-migration.csv"
+  },
+  "keywords": [
+    "shopify",
+    "shopify-b2b",
+    "wholesale",
+    "company-location",
+    "vies",
+    "vat-validation",
+    "abn",
+    "csv-validator"
+  ],
+  "author": "Tovi Labs (https://toviarc.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
